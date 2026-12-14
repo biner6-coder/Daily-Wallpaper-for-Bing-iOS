@@ -11,19 +11,23 @@ permissions:
 jobs:
   build-and-test:
     runs-on: macos-15-intel
-    timeout-minutes: 25
+    timeout-minutes: 20
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      - name: Install XcodeGen if needed & generate .xcodeproj
+      - name: Generate .xcodeproj via official prebuilt XcodeGen binary
         run: |
-          if ! command -v xcodegen >/dev/null 2>&1; then
-            brew install xcodegen
+          if command -v xcodegen >/dev/null 2>&1; then
+            xcodegen generate
+          else
+            curl -fsSL --retry 3 -L "https://github.com/yonaskolb/XcodeGen/releases/latest/download/xcodegen.zip" -o /tmp/xcodegen.zip
+            unzip -q -o /tmp/xcodegen.zip -d /tmp/xcodegen_dist
+            chmod +x /tmp/xcodegen_dist/xcodegen/bin/xcodegen
+            /tmp/xcodegen_dist/xcodegen/bin/xcodegen generate
           fi
-          xcodegen generate
           ls -la DailyWallpaperForBing.xcodeproj
 
       - name: Build Release App & WidgetKit Extension (Simulator, unsigned)
@@ -72,7 +76,18 @@ jobs:
           git add DailyWallpaperForBing.xcodeproj
           if ! git diff --cached --quiet; then
             git commit -m "chore: commit verified DailyWallpaperForBing.xcodeproj [skip ci]"
-            git push origin HEAD:main
+            pushed=0
+            for attempt in 1 2 3 4; do
+              if git push origin HEAD:main; then
+                pushed=1
+                break
+              fi
+              echo "git push attempt $attempt failed, retrying in 5s..."
+              sleep 5
+            done
+            if [ "$pushed" -ne 1 ]; then
+              exit 1
+            fi
           fi
 
       - name: Upload Ready-to-Open Xcode Project Archive
