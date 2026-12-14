@@ -1,0 +1,613 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0137C038BB4F40C9C321C069 /* ImageStudioProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42A122D8273160CB90C3BF65 /* ImageStudioProcessor.swift */; };
+		23A6F8CB0ACC770A69C1DB74 /* AdaptiveRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4F696C2DB582E588760C117 /* AdaptiveRootView.swift */; };
+		338022F868D78313AAE750DA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9BA68DB132D0C6EA19251006 /* Assets.xcassets */; };
+		396E44291B0A150F855EA4C6 /* DailyWallpaperWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D100B6E84E7595DE4FB673 /* DailyWallpaperWidget.swift */; };
+		3B84A7B47A950B152BE4A25F /* SharedLocalization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62167E1530E05A4B606EFD1B /* SharedLocalization.swift */; };
+		3F1CAE09541956F5C7D230A1 /* TodayAndGalleryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = F91431A19FBF46F08478A583 /* TodayAndGalleryViews.swift */; };
+		3F23F782DEEBE7EB679201B6 /* DailyWallpaperWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 34B1664EC4E0949958DAD8A6 /* DailyWallpaperWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		3F766C301B0DC4D0BB1C5F73 /* SharedBingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8EBEBDE4C62A85E8FB133D0 /* SharedBingService.swift */; };
+		482F10EB57C1D2605D6B76EF /* WallpaperShortcutsIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = E38164FD154D960CDBC65B3F /* WallpaperShortcutsIntents.swift */; };
+		571685104C9955E0FC73AC97 /* DailyWallpaperForBingApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74619D4ECCC0C6CCD43DAA3E /* DailyWallpaperForBingApp.swift */; };
+		573A52DAD06CF459FD5AB79E /* SharedLocalization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62167E1530E05A4B606EFD1B /* SharedLocalization.swift */; };
+		61F676995F0E00626116C900 /* SharedModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13EDB0AA5B686021507B927D /* SharedModels.swift */; };
+		62B019DE8DD39F6FF30690E8 /* SharedBingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8EBEBDE4C62A85E8FB133D0 /* SharedBingService.swift */; };
+		78433AF29526124401884D73 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6A1B831E50D8D1235965E98 /* AppViewModel.swift */; };
+		7C5E42CDEFAFCBB6E520517F /* WallpaperStudioSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF4B18B03BA65B9344E82C2D /* WallpaperStudioSheet.swift */; };
+		CAC8C6BE5C7E951C61DEE3D5 /* DailyWallpaperForBingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F2868C5370ECD7747F83906 /* DailyWallpaperForBingTests.swift */; };
+		FA4F0618D67E1005DA441E59 /* ShortcutsAndSettingsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CD4C6953BFFEFB8C69A69B7 /* ShortcutsAndSettingsViews.swift */; };
+		FF52CFE16469164CC402D453 /* SharedModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13EDB0AA5B686021507B927D /* SharedModels.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		42A71DAD20F0C74907D5E169 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 06274280D7F89C7966AB216A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C3804541771C95C8A3017D51;
+			remoteInfo = DailyWallpaperWidgetExtension;
+		};
+		F0BE974F2C3901DD24F82F96 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 06274280D7F89C7966AB216A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F9AD518E8C97AA78FD2398B7;
+			remoteInfo = DailyWallpaperForBing;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		DC7E68111215F852E8EFD6FD /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				3F23F782DEEBE7EB679201B6 /* DailyWallpaperWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0F2868C5370ECD7747F83906 /* DailyWallpaperForBingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyWallpaperForBingTests.swift; sourceTree = "<group>"; };
+		13EDB0AA5B686021507B927D /* SharedModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedModels.swift; sourceTree = "<group>"; };
+		18D100B6E84E7595DE4FB673 /* DailyWallpaperWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyWallpaperWidget.swift; sourceTree = "<group>"; };
+		34B1664EC4E0949958DAD8A6 /* DailyWallpaperWidgetExtension.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = DailyWallpaperWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		42A122D8273160CB90C3BF65 /* ImageStudioProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageStudioProcessor.swift; sourceTree = "<group>"; };
+		4DCF249B8C14A5BA58C65F15 /* DailyWallpaperForBingTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = DailyWallpaperForBingTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		62167E1530E05A4B606EFD1B /* SharedLocalization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedLocalization.swift; sourceTree = "<group>"; };
+		74619D4ECCC0C6CCD43DAA3E /* DailyWallpaperForBingApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyWallpaperForBingApp.swift; sourceTree = "<group>"; };
+		9BA68DB132D0C6EA19251006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9CD4C6953BFFEFB8C69A69B7 /* ShortcutsAndSettingsViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutsAndSettingsViews.swift; sourceTree = "<group>"; };
+		B6A1B831E50D8D1235965E98 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		C8EBEBDE4C62A85E8FB133D0 /* SharedBingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedBingService.swift; sourceTree = "<group>"; };
+		DF4B18B03BA65B9344E82C2D /* WallpaperStudioSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallpaperStudioSheet.swift; sourceTree = "<group>"; };
+		E38164FD154D960CDBC65B3F /* WallpaperShortcutsIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallpaperShortcutsIntents.swift; sourceTree = "<group>"; };
+		E880284DA904AA136F65E612 /* DailyWallpaperForBing.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = DailyWallpaperForBing.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F4F696C2DB582E588760C117 /* AdaptiveRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdaptiveRootView.swift; sourceTree = "<group>"; };
+		F91431A19FBF46F08478A583 /* TodayAndGalleryViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayAndGalleryViews.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		135BE0A6231BD438854FB350 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				0F2868C5370ECD7747F83906 /* DailyWallpaperForBingTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		1935C56601787400EC225443 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				B6A1B831E50D8D1235965E98 /* AppViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		6B0A3BEC2523F2C1929D8FB5 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F4F696C2DB582E588760C117 /* AdaptiveRootView.swift */,
+				9CD4C6953BFFEFB8C69A69B7 /* ShortcutsAndSettingsViews.swift */,
+				F91431A19FBF46F08478A583 /* TodayAndGalleryViews.swift */,
+				DF4B18B03BA65B9344E82C2D /* WallpaperStudioSheet.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		9EC6B222BEF16D1854FF02A7 = {
+			isa = PBXGroup;
+			children = (
+				D978812360BB1D531B5CD9AD /* App */,
+				DC8ACF3C92130ACA48CC35AB /* Shared */,
+				135BE0A6231BD438854FB350 /* Tests */,
+				A78D26BF2D15CECF4058E0AD /* Widget */,
+				F67CB7A8B18AD50F8669C067 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9FFFDE82F5A08BBE8A7B3D75 /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				E38164FD154D960CDBC65B3F /* WallpaperShortcutsIntents.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		A78D26BF2D15CECF4058E0AD /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				18D100B6E84E7595DE4FB673 /* DailyWallpaperWidget.swift */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		A9D3719BE3160463CA6E756A /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				42A122D8273160CB90C3BF65 /* ImageStudioProcessor.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		D978812360BB1D531B5CD9AD /* App */ = {
+			isa = PBXGroup;
+			children = (
+				74619D4ECCC0C6CCD43DAA3E /* DailyWallpaperForBingApp.swift */,
+				9FFFDE82F5A08BBE8A7B3D75 /* Intents */,
+				FDC7936D2C03DA88F5F2365B /* Resources */,
+				A9D3719BE3160463CA6E756A /* Services */,
+				1935C56601787400EC225443 /* ViewModels */,
+				6B0A3BEC2523F2C1929D8FB5 /* Views */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		DC8ACF3C92130ACA48CC35AB /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				C8EBEBDE4C62A85E8FB133D0 /* SharedBingService.swift */,
+				62167E1530E05A4B606EFD1B /* SharedLocalization.swift */,
+				13EDB0AA5B686021507B927D /* SharedModels.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		F67CB7A8B18AD50F8669C067 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E880284DA904AA136F65E612 /* DailyWallpaperForBing.app */,
+				4DCF249B8C14A5BA58C65F15 /* DailyWallpaperForBingTests.xctest */,
+				34B1664EC4E0949958DAD8A6 /* DailyWallpaperWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FDC7936D2C03DA88F5F2365B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				9BA68DB132D0C6EA19251006 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		411E195B200056B1D86D30E8 /* DailyWallpaperForBingTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 76C9603637E516C85EE9D2D3 /* Build configuration list for PBXNativeTarget "DailyWallpaperForBingTests" */;
+			buildPhases = (
+				F82ACE46DA4E81080E1905B8 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3BFE1074484703D602308FE0 /* PBXTargetDependency */,
+			);
+			name = DailyWallpaperForBingTests;
+			packageProductDependencies = (
+			);
+			productName = DailyWallpaperForBingTests;
+			productReference = 4DCF249B8C14A5BA58C65F15 /* DailyWallpaperForBingTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C3804541771C95C8A3017D51 /* DailyWallpaperWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C14E962681A25AE098D8B659 /* Build configuration list for PBXNativeTarget "DailyWallpaperWidgetExtension" */;
+			buildPhases = (
+				C082049C39E29B07CB485C43 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DailyWallpaperWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = DailyWallpaperWidgetExtension;
+			productReference = 34B1664EC4E0949958DAD8A6 /* DailyWallpaperWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F9AD518E8C97AA78FD2398B7 /* DailyWallpaperForBing */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2F5ABF596B37A522ED3BEA61 /* Build configuration list for PBXNativeTarget "DailyWallpaperForBing" */;
+			buildPhases = (
+				AE3DAFA4309E6F46FA53C224 /* Sources */,
+				10D45E118AB25D1C63C43D35 /* Resources */,
+				DC7E68111215F852E8EFD6FD /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F4EF79852FC7BD0950434CF8 /* PBXTargetDependency */,
+			);
+			name = DailyWallpaperForBing;
+			packageProductDependencies = (
+			);
+			productName = DailyWallpaperForBing;
+			productReference = E880284DA904AA136F65E612 /* DailyWallpaperForBing.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		06274280D7F89C7966AB216A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					411E195B200056B1D86D30E8 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					C3804541771C95C8A3017D51 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					F9AD518E8C97AA78FD2398B7 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = F63D2E727CBBD07E1981C7B2 /* Build configuration list for PBXProject "DailyWallpaperForBing" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9EC6B222BEF16D1854FF02A7;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F67CB7A8B18AD50F8669C067 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F9AD518E8C97AA78FD2398B7 /* DailyWallpaperForBing */,
+				C3804541771C95C8A3017D51 /* DailyWallpaperWidgetExtension */,
+				411E195B200056B1D86D30E8 /* DailyWallpaperForBingTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		10D45E118AB25D1C63C43D35 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				338022F868D78313AAE750DA /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AE3DAFA4309E6F46FA53C224 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				23A6F8CB0ACC770A69C1DB74 /* AdaptiveRootView.swift in Sources */,
+				78433AF29526124401884D73 /* AppViewModel.swift in Sources */,
+				571685104C9955E0FC73AC97 /* DailyWallpaperForBingApp.swift in Sources */,
+				0137C038BB4F40C9C321C069 /* ImageStudioProcessor.swift in Sources */,
+				62B019DE8DD39F6FF30690E8 /* SharedBingService.swift in Sources */,
+				573A52DAD06CF459FD5AB79E /* SharedLocalization.swift in Sources */,
+				61F676995F0E00626116C900 /* SharedModels.swift in Sources */,
+				FA4F0618D67E1005DA441E59 /* ShortcutsAndSettingsViews.swift in Sources */,
+				3F1CAE09541956F5C7D230A1 /* TodayAndGalleryViews.swift in Sources */,
+				482F10EB57C1D2605D6B76EF /* WallpaperShortcutsIntents.swift in Sources */,
+				7C5E42CDEFAFCBB6E520517F /* WallpaperStudioSheet.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C082049C39E29B07CB485C43 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				396E44291B0A150F855EA4C6 /* DailyWallpaperWidget.swift in Sources */,
+				3F766C301B0DC4D0BB1C5F73 /* SharedBingService.swift in Sources */,
+				3B84A7B47A950B152BE4A25F /* SharedLocalization.swift in Sources */,
+				FF52CFE16469164CC402D453 /* SharedModels.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F82ACE46DA4E81080E1905B8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CAC8C6BE5C7E951C61DEE3D5 /* DailyWallpaperForBingTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3BFE1074484703D602308FE0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F9AD518E8C97AA78FD2398B7 /* DailyWallpaperForBing */;
+			targetProxy = F0BE974F2C3901DD24F82F96 /* PBXContainerItemProxy */;
+		};
+		F4EF79852FC7BD0950434CF8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C3804541771C95C8A3017D51 /* DailyWallpaperWidgetExtension */;
+			targetProxy = 42A71DAD20F0C74907D5E169 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		321968BF903508BA82736026 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.biner6.dailywallpaperforbing;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		69AD76F8AD02DA168F6926C9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		708AE28D7FEA5ECCBC4FCB07 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.biner6.dailywallpaperforbing.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DailyWallpaperForBing.app/DailyWallpaperForBing";
+			};
+			name = Debug;
+		};
+		859895863B657D0AE9786523 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.biner6.dailywallpaperforbing.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		936A8C47685BED634F137D23 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.biner6.dailywallpaperforbing.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DailyWallpaperForBing.app/DailyWallpaperForBing";
+			};
+			name = Release;
+		};
+		CD25E7E10361B3DBDC947651 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DDF42E89AC56C3D89F503880 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.biner6.dailywallpaperforbing.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E7182F356AFE1FCC688942CF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.biner6.dailywallpaperforbing;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2F5ABF596B37A522ED3BEA61 /* Build configuration list for PBXNativeTarget "DailyWallpaperForBing" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E7182F356AFE1FCC688942CF /* Debug */,
+				321968BF903508BA82736026 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		76C9603637E516C85EE9D2D3 /* Build configuration list for PBXNativeTarget "DailyWallpaperForBingTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				708AE28D7FEA5ECCBC4FCB07 /* Debug */,
+				936A8C47685BED634F137D23 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C14E962681A25AE098D8B659 /* Build configuration list for PBXNativeTarget "DailyWallpaperWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DDF42E89AC56C3D89F503880 /* Debug */,
+				859895863B657D0AE9786523 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F63D2E727CBBD07E1981C7B2 /* Build configuration list for PBXProject "DailyWallpaperForBing" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CD25E7E10361B3DBDC947651 /* Debug */,
+				69AD76F8AD02DA168F6926C9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 06274280D7F89C7966AB216A /* Project object */;
+}
